@@ -1,4 +1,5 @@
 ##Instructions
+Although the shapes need to be polygons (with curved lines simulated by series of small straight lines), it's much easier to initially create the shapes with curved lines where curved lines are needed. The curved lines are easily converted to a series of straight lines.
 
 ###Import Background Image
 ![Import Background Image](images/inkscapeImportImage.png)
