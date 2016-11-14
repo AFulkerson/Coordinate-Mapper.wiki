@@ -9,3 +9,7 @@ The script automatically saves the output file in the same location as the .svg 
 That's it. The output file is now available. Make note of the image width and height in the results. These values are needed when the background image is added to the data source in Tableau.
 
 ### [Create Polygons in InkScape](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Polygons-in-InkScape)
+
+### Run Coordinate Mapper
+Click the 'Select File' button. 
+![Select File](images/CM1.png)
