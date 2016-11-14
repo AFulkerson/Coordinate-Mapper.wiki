@@ -1,0 +1,1 @@
+**Report bugs and issues [here](https://github.com/AFulkerson/Coordinate-Mapper/issues)**
