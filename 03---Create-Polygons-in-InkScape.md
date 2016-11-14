@@ -14,7 +14,10 @@ Although the shapes need to be polygons (with curved lines simulated by series o
 
 ###Create Polygons
 ![Shapes](images/inkscapeShapes1.png)
-See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for instructions for how to create shapes in InkScape.
+
+**Create the custom shapes in InkScape**
+
+See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for how to create shapes in InkScape. It doesn't matter what fill or stroke (line) color is used. However, it's easiest to see where the edges of shapes really are if you use a fill color with no stroke. Changing the opacity of the shapes (or the layer the shapes are created on) is also useful to see where the shapes should be in relation to the background image.
 
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
