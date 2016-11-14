@@ -12,6 +12,9 @@ Although the shapes need to be polygons (with curved lines simulated by series o
 
 **Resize the canvas to fit the image**
 
+###Create Polygons
+![Shapes](images/inkscapeShapes1.png)
+See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for instructions for how to create shapes in InkScape.
 
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
