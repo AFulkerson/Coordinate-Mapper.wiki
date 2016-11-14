@@ -5,6 +5,8 @@ Although the shapes need to be polygons (with curved lines simulated by series o
 
 [convert shapes to polygons](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#convert-shapes-to-polygons)
 
+[rename paths](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#rename-paths)
+
 ###Import Background Image
 ![Import Background Image](images/inkscapeImportImage.png)
 
