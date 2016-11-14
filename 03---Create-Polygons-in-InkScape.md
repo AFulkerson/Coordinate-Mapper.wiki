@@ -53,6 +53,15 @@ Repeat these steps for all curved lines. It's also a good idea to select all the
 [back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape)
 
 ###Rename Paths
+![XML editor](images/inkscapeNamePaths1.png)
+
+**Open the XML editor**
+
+![Rename paths](images/inkscapeNamePaths2.png)
+
+![Match data source](images/inkscapeNamePaths3.png)
+
+**Select a polygon. In the XML editor, select 'id,' change the id name to match the shape's corresponding value in the data source, and click 'Set'**
 
 
 
