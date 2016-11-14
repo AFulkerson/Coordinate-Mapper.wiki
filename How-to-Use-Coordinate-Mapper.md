@@ -25,5 +25,5 @@ That's it. The output file is now available. Make note of the image width and he
 
 The output file is now ready to use with Tableau
 
-##Create Custom Filled Map in Tableau
+##[Create Custom Filled Map in Tableau](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Custom-Filled-Map-in-Tableau)
 
