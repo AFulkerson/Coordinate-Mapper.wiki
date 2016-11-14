@@ -1,5 +1,5 @@
 ## Where the $#@%! is my output file?
-The script automatically saves the output file in the same location as the .svg file. The script will also name the output file the same as .svg file + "_coordinates.csv". (my-polygons.svg --> my-polygons_coordinates.csv)
+The script automatically saves the output file in the same location as the .svg file. The script will also name the output file the same as the .svg file + "_coordinates.csv". (my-polygons.svg --> my-polygons_coordinates.csv)
 
 ## Instructions
 1. Create the polygons and save the .svg file.
