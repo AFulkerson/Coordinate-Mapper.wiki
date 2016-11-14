@@ -6,7 +6,7 @@ The script automatically saves the output file in the same location as the .svg 
 2. Run Coordinate Mapper
 3. Create custom filled map in Tableau
 
-That's it. The output file is now available. Make note of the image width and height in the results. These values are needed when the background image is added to the data source in Tableau.
+_Click on the links below to see detailed instructions for creating polygons in InkScape and creating a custom filled map in Tableau._
 
 ### [Create Polygons in InkScape](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Polygons-in-InkScape)
 
@@ -21,9 +21,9 @@ That's it. The output file is now available. Make note of the image width and he
 
 ![Script Finished](images/CM3.png)
 
-**Make note of the image width and height**
+**Make note of the image width and height. These values are needed when the background image is added to the data source in Tableau**
 
-The output file is now ready to use with Tableau
+That's it. The output file is now available.
 
 ###[Create Custom Filled Map in Tableau](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Custom-Filled-Map-in-Tableau)
 
