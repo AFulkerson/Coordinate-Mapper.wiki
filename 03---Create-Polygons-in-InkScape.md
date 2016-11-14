@@ -24,6 +24,6 @@ See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for how to cr
 ###Convert Shapes to Polygons
 ![Select curved lines](images/inkscapeCurve1.png)
 
-**Using the 
+**Using the _edit paths by node_ tool (F2), select a curved line.**
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
