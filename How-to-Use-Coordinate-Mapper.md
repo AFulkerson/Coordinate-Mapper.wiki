@@ -11,5 +11,7 @@ That's it. The output file is now available. Make note of the image width and he
 ### [Create Polygons in InkScape](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Polygons-in-InkScape)
 
 ### Run Coordinate Mapper
-Click the 'Select File' button. 
 ![Select File](images/CM1.png)
+**Click the 'Select File' button. Navigate to the .svg file and click 'Open'.**
+
+
