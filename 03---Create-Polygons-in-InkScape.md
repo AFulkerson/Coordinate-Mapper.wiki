@@ -20,12 +20,16 @@ Although the shapes need to be polygons (with curved lines simulated by series o
 
 **Resize the canvas to fit the image**
 
+[back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape)
+
 ###Create Shapes
 ![Shapes](images/inkscapeShapes1.png)
 
 **Create the custom shapes in InkScape**
 
 See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for how to create shapes in InkScape. It doesn't matter what fill or stroke (line) color is used. However, it's easiest to see where the edges of shapes really are if you use a fill color with no stroke. Changing the opacity of the shapes (or the layer the shapes are created on) is also useful to see where the shapes should be in relation to the background image.
+
+[back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape)
 
 ###Convert Shapes to Polygons
 ![Select curved lines](images/inkscapeCurve1.png)
@@ -45,6 +49,8 @@ InkScape will keep the line(s) selected until you deselect them. Each time the '
 **While the lines are still selected, click the 'Make lines' button**
 
 Repeat these steps for all curved lines. It's also a good idea to select all the lines/shapes and click the 'Make lines' button again to make sure no curves are missed.
+
+[back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape)
 
 ###Rename Paths
 
