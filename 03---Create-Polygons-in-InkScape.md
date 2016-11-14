@@ -67,4 +67,8 @@ It's also a good idea at the end to select all the lines/shapes and click the 'M
 
 [back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#instructions)
 
+###Save File
+
+**Save the file in .svg format and run Coordinate Mapper**
+
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
