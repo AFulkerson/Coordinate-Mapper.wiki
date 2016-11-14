@@ -12,6 +12,7 @@ That's it. The output file is now available. Make note of the image width and he
 
 ### Run Coordinate Mapper
 ![Select File](images/CM1.png)
-**Click the 'Select File' button. Navigate to the .svg file and click 'Open'.**
+
+**Click 'Select File,' navigate to the .svg file, and click 'Open'.**
 
 
