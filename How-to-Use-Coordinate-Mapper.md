@@ -1,0 +1,1 @@
+The script will automatically save the output file in the same location as the .svg file with the .svg file's name + "_coordinates.csv". (my-polygons.svg --> my-polygons_coordinates.csv)
