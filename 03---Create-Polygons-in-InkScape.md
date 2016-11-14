@@ -2,6 +2,7 @@
 Although the shapes need to be polygons (with curved lines simulated by series of small straight lines), it's much easier to initially create the shapes using curved lines where curved lines are needed. The curved lines are easily converted to series of straight lines.
 
 [create shapes](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#create-shapes)
+[convert shapes to polygons](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#convert-shapes-to-polygons)
 
 ###Import Background Image
 ![Import Background Image](images/inkscapeImportImage.png)
@@ -24,6 +25,16 @@ See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for how to cr
 ###Convert Shapes to Polygons
 ![Select curved lines](images/inkscapeCurve1.png)
 
-**Using the _edit paths by node_ tool (F2), select a curved line.**
+**Using the 'Edit paths by node' tool (F2), select a curved line.**
+
+![Add nodes](images/inkscapeCurve2AddNode.png)
+
+**Add nodes to curved line by clicking the 'Add Node' button several times**
+
+The more nodes, the smoother the 'curve' will appear in the filled map. 
+
+
+
+InkScape will keep the line(s) selected until you deselect them. Each time the 'Add Node' button is clicked, it splits each selected line. It doesn't take many clicks to add lots of nodes. It took 6 clicks to add the nodes in the above screenshot.
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
