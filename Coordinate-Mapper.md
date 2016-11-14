@@ -2,4 +2,4 @@ Coordinate Mapper maps the location coordinates of points in polygons created in
 
 This script was created to support custom filled maps in Tableau. It has not been tested with any other data visualization software. However, it should work for other software that supports custom filled maps, assuming the software only requires path names, point order, and x, y coordinates.
 
-Also note this script supports .svg files created in [InkScape](https://inkscape.org/en/)
+Also note this script supports .svg files created in [InkScape](https://inkscape.org/en/). It will likely not work for .svg files created in other vector graphics programs such as Adobe Illustrator. Support for additional vector graphics programs may be included in future updates. 
