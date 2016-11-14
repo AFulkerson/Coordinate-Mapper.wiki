@@ -8,7 +8,7 @@ The script automatically saves the output file in the same location as the .svg 
 
 _Click on the links below to see detailed instructions for creating polygons in InkScape and creating a custom filled map in Tableau._
 
-### [Create Polygons in InkScape](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Polygons-in-InkScape)
+### [Create Polygons in InkScape](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape)
 
 ### Run Coordinate Mapper
 ![Select File](images/CM1.png)
@@ -25,5 +25,5 @@ _Click on the links below to see detailed instructions for creating polygons in 
 
 That's it. The output file is now available.
 
-###[Create Custom Filled Map in Tableau](https://github.com/AFulkerson/Coordinate-Mapper/wiki/Create-Custom-Filled-Map-in-Tableau)
+###[Create Custom Filled Map in Tableau](https://github.com/AFulkerson/Coordinate-Mapper/wiki/04---Create-Custom-Filled-Map-in-Tableau)
 
