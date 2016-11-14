@@ -1,6 +1,8 @@
 ##Instructions
 Although the shapes need to be polygons (with curved lines simulated by series of small straight lines), it's much easier to initially create the shapes using curved lines where curved lines are needed. The curved lines are easily converted to series of straight lines.
 
+[create shapes](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#create-shapes)
+
 ###Import Background Image
 ![Import Background Image](images/inkscapeImportImage.png)
 
