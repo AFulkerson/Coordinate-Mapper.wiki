@@ -30,9 +30,7 @@ See [InkScape tutorials](https://inkscape.org/en/learn/tutorials/) for how to cr
 
 ![Add nodes](images/inkscapeCurve2AddNode.png)
 
-**Add nodes to the curved line by clicking the 'Add Node' button several times**
-
-The more nodes, the smoother the 'curve' will appear in the filled map. 
+**Add nodes to the curved line by clicking the 'Add Node' button several times** _The more nodes, the smoother the 'curve' will appear in the filled map._
 
 ![Nodes added](images/inkscapeCurve3AddNode.png)
 
