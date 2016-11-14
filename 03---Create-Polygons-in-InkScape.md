@@ -38,8 +38,12 @@ InkScape will keep the line(s) selected until you deselect them. Each time the '
 
 ![Convert lines](images/inkscapeCurve4AddNode.png)
 
-**While all the lines are still selected, click the 'Make lines' button**
+**While the lines are still selected, click the 'Make lines' button**
 
 Repeat these steps for all curved lines. It's also a good idea to select all the lines/shapes and click the 'Make lines' button again to make sure no curves are missed.
+
+###Rename Paths
+
+
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
