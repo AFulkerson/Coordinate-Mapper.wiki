@@ -48,7 +48,9 @@ InkScape will keep the line(s) selected until you deselect them. Each time the '
 
 **While the lines are still selected, click the 'Make lines' button**
 
-Repeat these steps for all curved lines. It's also a good idea to select all the lines/shapes and click the 'Make lines' button again to make sure no curves are missed.
+Repeat these steps for all curved lines. 
+
+It's also a good idea at the end to select all the lines/shapes and click the 'Make lines' button again to make sure no curves are missed.
 
 [back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#instructions)
 
