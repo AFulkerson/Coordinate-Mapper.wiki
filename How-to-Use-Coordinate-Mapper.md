@@ -15,4 +15,11 @@ That's it. The output file is now available. Make note of the image width and he
 
 **Click 'Select File,' navigate to the .svg file, and click 'Open'.**
 
+![Run Script](images/CM2.png)
+
+**Click 'Run.'**
+
+![Script Finished](images/CM3.png)
+
+**Make note of the image width and height**
 
