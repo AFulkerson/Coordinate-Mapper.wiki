@@ -2,8 +2,9 @@
 The script automatically saves the output file in the same location as the .svg file. The script will also name the output file the same as .svg file + "_coordinates.csv". (my-polygons.svg --> my-polygons_coordinates.csv)
 
 ## Instructions
-1. [Create the polygons and save the .svg file.](https://github.com/AFulkerson/Coordinate-Mapper/wiki/How-to-Use-Coordinate-Mapper#create-polygons-in-inkscape)
+1. Create the polygons and save the .svg file.
 2. Run Coordinate Mapper
+3. Create custom filled map in Tableau
 
 That's it. The output file is now available. Make note of the image width and height in the results. These values are needed when the background image is added to the data source in Tableau.
 
