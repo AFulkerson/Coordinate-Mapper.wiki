@@ -23,3 +23,7 @@ That's it. The output file is now available. Make note of the image width and he
 
 **Make note of the image width and height**
 
+The output file is now ready to use with Tableau
+
+##Create Custom Filled Map in Tableau
+
