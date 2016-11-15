@@ -15,7 +15,11 @@ After creating the polygons and running the script, the output file can now be u
 ### Add Background Image
 ![Add image](images/Tableau2.png)
 
+![Add image](images/Tableau3.png)
+
 **Add the background image (the one imported into InkScape) to the coordinates datasource.**
+
+
 
 
 
