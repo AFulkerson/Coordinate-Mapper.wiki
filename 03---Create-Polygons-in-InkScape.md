@@ -48,15 +48,15 @@ InkScape will keep the line(s) selected until you deselect them. Each time the '
 
 ![Convert lines](images/inkscapeCurve4AddNode.png)
 
-**While the lines are still selected, click the 'Make lines' button**
-
-Repeat these steps for all curved lines. 
+**While the lines are still selected, click the 'Make lines' button. Repeat these steps for all curved lines.**
 
 It's also a good idea at the end to select all the lines/shapes and click the 'Make lines' button again to make sure no curves are missed.
 
 [back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#instructions)
 
 ###Rename Paths
+It's not required to change the path names to use the script. The path names can be changed in the .csv file. However, it saves some time to do it here.
+
 ![XML editor](images/inkscapeNamePaths1.png)
 
 **Open the XML editor**
@@ -65,7 +65,7 @@ It's also a good idea at the end to select all the lines/shapes and click the 'M
 
 ![Match data source](images/inkscapeNamePaths3.png)
 
-**Select a polygon. In the XML editor, select 'id,' change the id name to match the shape's corresponding value in the data source, and click 'Set'**
+**Select a polygon. In the XML editor, select 'id,' change the id name to match the shape's corresponding value in the data source, and click 'Set.' Repeat this step for each polygon**
 
 [back to top](https://github.com/AFulkerson/Coordinate-Mapper/wiki/03---Create-Polygons-in-InkScape#instructions)
 
