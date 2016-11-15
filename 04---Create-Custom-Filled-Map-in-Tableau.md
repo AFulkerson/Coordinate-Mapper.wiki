@@ -29,6 +29,7 @@ After creating the polygons and running the script, the output file can now be u
 * X --> Columns Shelf
 * Y --> Rows Shelf
 * Point Order --> Path
+
 **Add the 'Path Name' dimension to either the Color or Details mark.**
 
 ![Dimeonsion](images/Tableau5.png)
@@ -38,8 +39,6 @@ After creating the polygons and running the script, the output file can now be u
 ![Edit axis](images/Tableau6.png)
 
 **Edit the X/Y Axis to be fixed, starting at 0 and ending at the width/height values used for the image.**
-
-
 
 
 [Back to How to Use Coordinate Mapper](https://github.com/AFulkerson/Coordinate-Mapper/wiki/02---How-to-Use-Coordinate-Mapper)
