@@ -29,12 +29,11 @@ After creating the polygons and running the script, the output file can now be u
 * X --> Columns Shelf
 * Y --> Rows Shelf
 * Point Order --> Path
+**Add the 'Path Name' dimension to either the Color or Details mark.**
 
 ![Dimeonsion](images/Tableau5.png)
 
 **Change the measures to 'Dimension.' (but leave them as 'Continuous')**
-
-**Add the 'Path Name' dimension to either the Color or Details mark.**
 
 ![Edit axis](images/Tableau6.png)
 
